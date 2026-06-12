@@ -1,0 +1,81 @@
+
+--- Action ---
+"import React from 'react';\nimport { AbsoluteFill, Series } from 'remotion';\nimport { PhoneMockup } from './components/PhoneMockup';\nimport { \n  Scene1, \n  Scene2, \n  Scene3, \n  Scene4, \n  Scene5, \n  Scene6 \n} from './components/Scenes';\nimport 
+<truncated 1573 bytes>
+--- Action ---
+"import React from 'react';\nimport { AbsoluteFill, useCurrentFrame, interpolate, spring } from 'remotion';\nimport { PhoneMockup } from './components/PhoneMockup';\nimport { \n  Scene1, \n  Scene2, \n  Scene3, \n  Scene4, \n  Scene5, \n  Scene6 \n} from '
+<truncated 5002 bytes>
+--- Action ---
+"import { AbsoluteFill, useCurrentFrame, Series } from 'remotion';\n"
+--- Action ---
+""
+--- Action ---
+"      <div style={{ flex: 1 }}>\n        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>\n          <h3 style={{ \n            fontSize: 13, \n            fontWeight: 900, \n            textTransform: 'uppercase', 
+<truncated 500 bytes>
+--- Action ---
+"      <div style={{ flex: 1 }}>\n        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>\n          <h3 style={{ \n            fontSize: 13, \n            fontWeight: 900, \n            textTransform: 'uppercase', 
+<truncated 478 bytes>
+--- Action ---
+"          </div>\n        </div>\n      </div>\n    </AbsoluteFill>\n"
+--- Action ---
+"          </div>\n        </div>\n      </div>\n    </div>\n    </AbsoluteFill>\n"
+--- Action ---
+"              <PhoneMockup>\n                <div style={{ paddingTop: 30, height: '100%' }}>\n                  <Series>\n                    {STEP_DURATIONS.map((duration, i) => {\n                      const Scene = [Scene1, Scene2, Scene3, Scene4, Sce
+<truncated 345 bytes>
+--- Action ---
+"            <div style={{ \n              width: 650, \n              zIndex: 1, \n              transform: `translateX(${listX}px)`,\n              opacity: listEntrance,\n              display: 'flex',\n              flexDirection: 'column',\n          
+<truncated 1132 bytes>
+--- Action ---
+"            <div style={{ \n              width: 650, \n              zIndex: 1, \n              transform: `translateX(${listX}px)`,\n              opacity: listEntrance,\n              display: 'flex',\n              flexDirection: 'column',\n          
+<truncated 1053 bytes>
+--- Action ---
+"            <div style={{ display: 'flex', flexDirection: 'column', gap: 8, width: '100%', alignItems: 'center' }}>\n"
+--- Action ---
+"            <div style={{ \n              zIndex: 1, \n              transform: `translateX(${phoneX}px) scale(${phoneEntrance * 1.2})`, // Decreased from 1.25x to 1.2x\n              opacity: phoneEntrance,\n              flex: 1,\n              display:
+<truncated 68 bytes>
+--- Action ---
+"import { AbsoluteFill, useCurrentFrame, Series, interpolate, spring } from 'remotion';\n"
+--- Action ---
+"              <PhoneMockup>\n                <div style={{ \n                  paddingTop: 30, \n                  height: '100%', \n                  position: 'relative', \n                  overflow: 'hidden' \n                }}>\n"
+--- Action ---
+"                  <Series>\n                    {STEP_DURATIONS.map((duration, i) => {\n                      const Scene = [Scene1, Scene2, Scene3, Scene4, Scene5, Scene6][i];\n                      const sfx = [\n                        'tap.mp3',\n    
+<truncated 582 bytes>
+--- Action ---
+"                    return (\n                      <Series.Sequence key={i} durationInFrames={duration}>\n                        {/* Uncomment the line below once you have added the sfx files to public/asset/ */}\n                        {/* <Audio src=
+<truncated 152 bytes>
+--- Action ---
+"export const VcardlyDemo: React.FC = () => {\n  const frame = useCurrentFrame();\n  \n  const phoneEntrance = spring({\n    frame,\n    fps: FPS,\n    config: SPRING_CONFIG,\n    durationInFrames: 60,\n  });\n\n  const listEntrance = spring({\n    frame: 
+<truncated 9014 bytes>
+--- Action ---
+"export const VcardlyDemo: React.FC = () => {\n  const frame = useCurrentFrame();\n  \n  const phoneEntrance = spring({\n    frame,\n    fps: FPS,\n    config: SPRING_CONFIG,\n    durationInFrames: 60,\n  });\n\n  const listEntrance = spring({\n    frame: 
+<truncated 8789 bytes>
+--- Action ---
+"export const VcardlyDemo: React.FC = () => {\n  const frame = useCurrentFrame();\n  \n  const phoneEntrance = spring({\n    frame,\n    fps: FPS,\n    config: SPRING_CONFIG,\n    durationInFrames: 60,\n  });\n\n  const listEntrance = spring({\n    frame: 
+<truncated 8789 bytes>
+--- Action ---
+"  const frame = useCurrentFrame();\n  \n  const phoneEntrance = spring({\n    frame,\n    fps: FPS,\n    config: SPRING_CONFIG,\n    durationInFrames: 60,\n  });\n\n  const listEntrance = spring({\n    frame: frame - 15,\n    fps: FPS,\n    config: { ...S
+<truncated 1185 bytes>
+--- Action ---
+"import React from 'react';\nimport { AbsoluteFill, useCurrentFrame, Series, interpolate, spring, Audio, staticFile } from 'remotion';\nimport { PhoneMockup } from './components/PhoneMockup';\nimport { \n  Scene1, \n  Scene2, \n  Scene3, \n  Scene4, \n  Sc
+<truncated 12487 bytes>
+--- Action ---
+"      backgroundColor: isActive ? 'rgba(0, 102, 255, 0.03)' : 'transparent',\n      boxShadow: isActive ? `0 20px 40px -15px ${BRAND_COLORS.primary}22` : 'none',\n      border: isActive ? `2px solid ${BRAND_COLORS.primary}` : '2px solid transparent',\n"
+--- Action ---
+"import { AbsoluteFill, useCurrentFrame, Series, interpolate, spring, Audio } from 'remotion';\nimport { PhoneMockup } from './components/PhoneMockup';\nimport { \n  Scene1, \n  Scene2, \n  Scene3, \n  Scene4, \n  Scene5, \n  Scene6 \n} from './components/
+<truncated 266 bytes>
+--- Action ---
+"import { AbsoluteFill, useCurrentFrame, Series, interpolate, spring, Audio, staticFile } from 'remotion';\n"
+--- Action ---
+"  return (\n    <AbsoluteFill style={{ backgroundColor: BRAND_COLORS.background }}>\n      <Audio src={staticFile('asset/bgm.mp3')} volume={0.2} loop />\n      <Series>\n"
+--- Action ---
+"import { AbsoluteFill, useCurrentFrame, Series, interpolate, spring, Audio, staticFile } from 'remotion';\n"
+--- Action ---
+"      <Audio \n        src={staticFile(\"/asset/bgm.mp3\")} \n        volume={0.2} \n      />\n"
+--- Action ---
+"      <Audio \n        src={staticFile(\"/asset/back.mp3\")} \n        volume={0.2} \n        trimBefore={1800}\n      />\n"
+--- Action ---
+"      <Audio \n        src={staticFile(\"/asset/back.mp3\")} \n        volume={0.1} \n"
+--- Action ---
+"      <Sequence durationInFrames={TOTAL_DURATION}>\n"
+--- Action ---
+"import React from 'react';\nimport { AbsoluteFill, useCurrentFrame, Series, Sequence, interpolate, spring, staticFile } from 'remotion';\nimport { Audio } from '@remotion/media';\n"
